@@ -2,6 +2,8 @@
 
 ## Non publié
 
+- Correctif : le QR code de don Bitcoin contient l'adresse seule au lieu de l'URI `bitcoin:…`, que des wallets lisaient puis refusaient. Paquet commun-crypto épinglé sur le tag `v1.3.1` (commun D-012) au lieu de la branche `v1.2-klines`.
+
 - Aperçu des liens : un lien vers l'outil partagé sur X, Mastodon, Discord ou une messagerie affiche une carte avec titre, description et image (balises Open Graph, image `og.png` 1200×630). Aucun effet sur le fonctionnement ni sur vos données.
 
 ## 1.1.0 — Saisie plus rapide
