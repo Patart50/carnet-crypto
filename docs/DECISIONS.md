@@ -86,3 +86,6 @@ Cause du décalage : un champ s'étirait verticalement quand un voisin de la mê
 ## D-026 ✅ Import : pas de filtre par nom, mais le bon dossier
 Un navigateur ne permet pas de filtrer le sélecteur de fichiers par nom, seulement par type (.json). Sur Chrome et Edge, l'export ouvre un sélecteur d'enregistrement et l'import un sélecteur d'ouverture partageant le même identifiant : l'import rouvre le dossier de la dernière sauvegarde. Ailleurs : téléchargement et sélecteur classique. Glisser-déposer d'un fichier sur les réglages, partout. Le nom du fichier est rappelé dans l'aperçu avant import.
 
+
+## D-027 ✅ commun-crypto v1.3.1, épinglé par tag
+Constaté par Arnaud le 11 déc. 2026 : le QR code de don Bitcoin (`bitcoin:bc1q…`) est lu par son wallet, puis refusé. Corrigé dans commun-crypto v1.3.1 (commun D-012). La dépendance passe de la branche `v1.2-klines` (contraire à commun D-001 : une branche peut bouger) au tag `v1.3.1`, qui contient le même `klines` ; mêmes tests.
